@@ -3,3 +3,4 @@ caldera_luftapi:
         hostname: luft.jetzt
         port: 443
         verify: true
+        auth_bearer: '%env(LUFT_API_TOKEN)%'
